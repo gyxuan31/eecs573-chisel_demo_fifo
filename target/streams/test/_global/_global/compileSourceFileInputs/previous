@@ -1,0 +1,1 @@
+["sbt.Task[scala.collection.immutable.Map[java.lang.String, scala.collection.Seq[scala.Tuple2[java.nio.file.Path, sbt.nio.FileStamp]]]]",{"2.12.10":{"hashes":[["/home/gyxuan/chisel-tutorial/src/test/scala/hello/FifoSpec.scala","b64f0caadc2cf9dff15a4578807320cfd44b96f7"]],"lastModifiedTimes":[]}}]
